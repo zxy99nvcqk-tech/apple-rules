@@ -1,4 +1,4 @@
-# Apple 锁地区服务(AI区域判定/TV+) -> 代理(源:github.com/zxy99nvcqk-tech/apple-rules(与软路由同步),对应 AI_US/STREAM_HK)
+# Apple 锁地区服务(AI区域判定/TV+) -> 代理(源:github.com/zxy99nvcqk-tech/apple-rules,与软路由同步;软路由侧出口=APPLE_AUTO 测速组:HK_AUTO(港VMISS)↔HK-1(港落地))
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
