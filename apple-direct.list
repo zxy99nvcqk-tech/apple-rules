@@ -1,0 +1,22 @@
+# Apple 大流量/账号/推送服务 -> 直连(源:github.com/zxy99nvcqk-tech/apple-rules(与软路由同步))
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,icloud-content.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,cloudkit.apple.com
+DOMAIN-SUFFIX,me.com
+DOMAIN-SUFFIX,mac.com
+DOMAIN-SUFFIX,appleid.apple.com
+DOMAIN-SUFFIX,apple-account.apple.com
+DOMAIN-SUFFIX,idmsa.apple.com
+DOMAIN-SUFFIX,apps.apple.com
+DOMAIN-SUFFIX,itunes.apple.com
+DOMAIN-SUFFIX,itunes.com
+DOMAIN-SUFFIX,testflight.apple.com
+DOMAIN-SUFFIX,books.apple.com
+DOMAIN-SUFFIX,push.apple.com
+DOMAIN-SUFFIX,smp-device.apple.com
+DOMAIN-SUFFIX,ocsp.apple.com
+DOMAIN-SUFFIX,crl.apple.com
+DOMAIN-SUFFIX,crls.apple.com
+DOMAIN-SUFFIX,certsetup.apple.com
+DOMAIN-SUFFIX,dev-crl.apple.com
